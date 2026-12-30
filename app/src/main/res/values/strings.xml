@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Year in Pixels</string>
+    <string name="kicker">A year in pixels</string>
+    <string name="lead">One square a night. Red for rough, blue for the meh ones, green for great.</string>
+    <string name="color_today">Color today</string>
+    <string name="previous_year">Previous year</string>
+    <string name="next_year">Next year</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="so_far">So far</string>
+    <string name="tally">%1$d of %2$d days colored</string>
+    <string name="tally_streak">%1$d of %2$d days colored, %3$d nights in a row</string>
+    <string name="grid_description">The year, one square per day. Months run across, days run down. Tap a square to color it.</string>
+
+    <string name="mood_1">Rough</string>
+    <string name="mood_2">Low</string>
+    <string name="mood_3">Meh</string>
+    <string name="mood_4">Good</string>
+    <string name="mood_5">Great</string>
+    <string name="blank">Blank</string>
+    <string name="picked">picked</string>
+
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="days_ago">%1$d days ago</string>
+    <string name="in_days">In %1$d days</string>
+    <string name="note_hint">A few words about why</string>
+    <string name="clear_day">Clear this day</string>
+    <string name="hint_future">This day hasn\'t happened yet.</string>
+    <string name="hint_pick_for_note">Pick a color to save this note.</string>
+    <string name="hint_pick">Pick a color for this day.</string>
+    <string name="hint_saved">Saved on this phone.</string>
+
+    <string name="reminder_title">Nightly reminder</string>
+    <string name="reminder_switch">Remind me each night</string>
+    <string name="reminder_time">Reminder time</string>
+    <string name="reminder_on_note">You get a notification around %1$s on nights you haven\'t colored yet.</string>
+    <string name="reminder_off_note">Off. Turn it on for a nudge each night you haven\'t colored yet.</string>
+    <string name="reminder_blocked_note">Notifications are blocked for this app. Allow them in the phone\'s settings, then turn the reminder on.</string>
+    <string name="send_test">Send a test notification</string>
+    <string name="test_blocked">Turn the reminder on first, so the app may notify you.</string>
+    <string name="data_title">Your year</string>
+    <string name="data_note">Your days are stored on this phone only.</string>
+    <string name="export">Share the year as CSV</string>
+    <string name="export_empty">Nothing to share yet.</string>
+
+    <string name="channel_name">Nightly reminder</string>
+    <string name="notify_title">How was today?</string>
+    <string name="notify_text">Color your square for %1$s.</string>
+    <string name="notify_test_text">This is how your nightly reminder will look.</string>
+
+    <string name="widget_description">Color today from the home screen</string>
+    <string name="widget_today">Today</string>
+</resources>

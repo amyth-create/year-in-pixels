@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M25,25h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M40,25h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_4"
+        android:pathData="M55,25h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_5"
+        android:pathData="M70,25h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M25,40h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_2"
+        android:pathData="M40,40h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M55,40h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_4"
+        android:pathData="M70,40h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_1"
+        android:pathData="M25,55h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M40,55h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M55,55h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_5"
+        android:pathData="M70,55h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M25,70h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_4"
+        android:pathData="M40,70h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M55,70h13v13h-13z" />
+    <path
+        android:fillColor="@color/mood_3"
+        android:pathData="M70,70h13v13h-13z" />
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F3F4F7</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="accent">#1A2030</color>
+    <color name="on_accent">#F3F4F7</color>
+    <color name="text_primary">#1A2030</color>
+    <color name="text_secondary">#586176</color>
+    <color name="text_muted">#8A92A6</color>
+    <color name="border">#C6CCD9</color>
+    <color name="border_faint">#E1E5EC</color>
+    <!-- Mood scale: red for rough, blue for the uneventful, meh days, green for great. -->
+    <color name="mood_1">#B5271F</color>
+    <color name="mood_2">#C0569E</color>
+    <color name="mood_3">#3F7FE6</color>
+    <color name="mood_4">#2FB3BD</color>
+    <color name="mood_5">#6CC64A</color>
+    <color name="check_light">#FFFFFF</color>
+    <color name="check_dark">#10131A</color>
+    <color name="ic_launcher_background">#F3F4F7</color>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/yearFragment">
+
+    <fragment
+        android:id="@+id/yearFragment"
+        android:name="com.personal.yearinpixels.ui.YearFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_year">
+        <action
+            android:id="@+id/action_year_to_day"
+            app:destination="@id/dayFragment" />
+        <action
+            android:id="@+id/action_year_to_settings"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dayFragment"
+        android:name="com.personal.yearinpixels.ui.DayFragment"
+        android:label="@string/color_today"
+        tools:layout="@layout/fragment_day">
+        <argument
+            android:name="date"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.personal.yearinpixels.ui.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+</navigation>
